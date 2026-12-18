@@ -18,6 +18,11 @@
       <h1 class="max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-6xl">Patitas · Algoritmia 2 (Semana 2)</h1>
       <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">Un recorrido práctico por listas enlazadas, colas de recepción y recursividad con JavaScript básico, claro y sin librerías externas.</p>
       <a class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-300 underline decoration-emerald-500/50 underline-offset-4 hover:text-emerald-200" href="README.md">Leer el README del proyecto <span aria-hidden="true">→</span></a>
+      <nav aria-label="Ir a un día" class="mt-8 flex flex-wrap gap-3 text-sm font-semibold">
+        <a class="rounded-lg border border-slate-700 bg-slate-900/70 px-4 py-2 text-slate-200 hover:border-emerald-400" href="#dia-1">Día 1 · v0.1</a>
+        <a class="rounded-lg border border-slate-700 bg-slate-900/70 px-4 py-2 text-slate-200 hover:border-cyan-400" href="#dia-2">Día 2 · v0.2</a>
+        <a class="rounded-lg border border-slate-700 bg-slate-900/70 px-4 py-2 text-slate-200 hover:border-violet-400" href="#dia-3">Día 3 · v1.0</a>
+      </nav>
     </div>
   </header>
 
@@ -31,40 +36,184 @@
       <div class="grid gap-5 lg:grid-cols-3">
         <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/70 p-6 shadow-xl shadow-black/10">
           <div class="mb-4 flex items-center justify-between">
-            <h3 class="text-xl font-bold text-white">v0.1 · Lista enlazada</h3>
+            <h3 class="text-xl font-bold text-white">Día 1 · v0.1</h3>
             <span class="rounded-full bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">Fundamentos</span>
           </div>
-          <p class="text-sm leading-6 text-slate-300">Clases <code class="text-emerald-200">Nodo</code> y <code class="text-emerald-200">ListaEnlazada</code>, operaciones básicas y pruebas de casos borde.</p>
+          <p class="text-sm leading-6 text-slate-300">Lista enlazada en JavaScript con clases <code class="text-emerald-200">Nodo</code> y <code class="text-emerald-200">ListaEnlazada</code>, probada en sus casos borde.</p>
           <p class="mt-4 text-sm text-slate-400">Incluye una comparación entre listas enlazadas y arreglos.</p>
           <div class="mt-auto flex flex-wrap gap-x-4 gap-y-2 pt-6 text-sm font-medium">
             <a class="text-emerald-300 hover:text-emerald-200" href="v0.1/nodo.js">nodo.js</a>
             <a class="text-emerald-300 hover:text-emerald-200" href="v0.1/lista-enlazada.js">lista-enlazada.js</a>
             <a class="text-emerald-300 hover:text-emerald-200" href="v0.1/tabla-lista-vs-arreglo.md">tabla comparativa</a>
+            <a class="text-emerald-300 hover:text-emerald-200" href="#dia-1">Probar en la página</a>
           </div>
         </article>
 
         <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/70 p-6 shadow-xl shadow-black/10">
           <div class="mb-4 flex items-center justify-between">
-            <h3 class="text-xl font-bold text-white">v0.2 · Recepción</h3>
+            <h3 class="text-xl font-bold text-white">Día 2 · v0.2</h3>
             <span class="rounded-full bg-cyan-400/10 px-3 py-1 text-xs font-semibold text-cyan-300">Turnos</span>
           </div>
           <p class="text-sm leading-6 text-slate-300">Cola de recepción con turnos normales y urgentes, manteniendo el orden de atención.</p>
           <p class="mt-4 text-sm text-slate-400">Deshacer y rehacer operaciones, con reporte de tiempos de espera.</p>
           <div class="mt-auto pt-6 text-sm font-medium">
             <a class="text-emerald-300 hover:text-emerald-200" href="v0.2/recepcion.js">recepcion.js</a>
+            <a class="ml-4 text-emerald-300 hover:text-emerald-200" href="#dia-2">Probar en la página</a>
           </div>
         </article>
 
         <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/70 p-6 shadow-xl shadow-black/10">
           <div class="mb-4 flex items-center justify-between">
-            <h3 class="text-xl font-bold text-white">v1.0 · Recursividad</h3>
+            <h3 class="text-xl font-bold text-white">Día 3 · v1.0</h3>
             <span class="rounded-full bg-violet-400/10 px-3 py-1 text-xs font-semibold text-violet-300">Catálogo</span>
           </div>
           <p class="text-sm leading-6 text-slate-300">Catálogo de categorías anidadas y operaciones recursivas sobre una lista enlazada.</p>
           <p class="mt-4 text-sm text-slate-400">Las demostraciones incluyen trazas de llamadas y retornos de la pila.</p>
           <div class="mt-auto pt-6 text-sm font-medium">
             <a class="text-emerald-300 hover:text-emerald-200" href="v1.0/catalogo-recursivo.js">catalogo-recursivo.js</a>
+            <a class="ml-4 text-emerald-300 hover:text-emerald-200" href="#dia-3">Probar en la página</a>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="dia-1" aria-labelledby="dia-1-titulo" class="mt-16 scroll-mt-8">
+      <div class="mb-8">
+        <p class="text-sm font-semibold uppercase tracking-widest text-emerald-400">Día 1 · v0.1</p>
+        <h2 id="dia-1-titulo" class="mt-2 text-3xl font-bold text-white">Lista enlazada</h2>
+        <p class="mt-3 max-w-3xl text-slate-300">Agrega, busca y elimina valores de una lista simple. Las pruebas de casos borde usan una lista independiente y no alteran la demostración.</p>
+      </div>
+
+      <div class="grid gap-5 lg:grid-cols-2">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <h3 class="text-lg font-bold text-white">Operaciones</h3>
+          <form id="form-lista" class="mt-4">
+            <label for="lista-valor" class="mb-2 block text-sm text-slate-300">Valor para agregar, buscar o eliminar</label>
+            <div class="flex flex-col gap-3 sm:flex-row">
+              <input id="lista-valor" class="min-w-0 flex-1 rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-white placeholder:text-slate-500 focus:border-emerald-400 focus:outline-none focus:ring-1 focus:ring-emerald-400" type="text" placeholder="Ej. Luna" autocomplete="off">
+              <button class="rounded-lg bg-emerald-400 px-4 py-2 font-semibold text-slate-950 hover:bg-emerald-300" type="submit" data-lista-accion="final">Agregar al final</button>
+            </div>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <button class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-medium hover:border-emerald-400" type="button" data-lista-accion="inicio">Agregar al inicio</button>
+              <button class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-medium hover:border-cyan-400" type="button" data-lista-accion="buscar">Buscar</button>
+              <button class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-medium hover:border-rose-400" type="button" data-lista-accion="eliminar">Eliminar primera coincidencia</button>
+            </div>
+          </form>
+          <p id="estado-lista" class="mt-4 min-h-6 text-sm text-slate-300" role="status" aria-live="polite"></p>
+          <div class="mt-3 rounded-xl border border-slate-800 bg-slate-950 p-4">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-wider text-slate-500">Recorrido desde la cabeza</p>
+            <div id="vista-lista" class="flex min-h-10 flex-wrap items-center gap-2 text-sm" aria-live="polite"></div>
+            <p id="tamano-lista" class="mt-3 text-xs text-slate-400"></p>
+          </div>
+          <button id="probar-casos" class="mt-4 rounded-lg border border-emerald-400/40 px-4 py-2 text-sm font-semibold text-emerald-300 hover:bg-emerald-400/10" type="button">Ejecutar pruebas de casos borde</button>
+          <p id="estado-pruebas-lista" class="mt-3 min-h-5 text-sm text-slate-300" role="status" aria-live="polite"></p>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h3 class="text-lg font-bold text-white">Lista enlazada vs. arreglo</h3>
+            <a class="text-sm font-medium text-emerald-300 hover:text-emerald-200" href="v0.1/tabla-lista-vs-arreglo.md">Abrir tabla en Markdown</a>
+          </div>
+          <div class="mt-4 overflow-x-auto">
+            <table class="w-full min-w-[32rem] border-collapse text-left text-sm">
+              <thead>
+                <tr class="border-b border-slate-700 text-slate-300">
+                  <th class="py-3 pr-4 font-semibold">Operación</th>
+                  <th class="py-3 pr-4 font-semibold">Lista enlazada</th>
+                  <th class="py-3 font-semibold">Arreglo</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-800 text-slate-400">
+                <tr><th class="py-3 pr-4 font-medium text-slate-200">Acceso por índice</th><td class="py-3 pr-4">O(n), recorrido desde la cabeza</td><td class="py-3">O(1), acceso directo</td></tr>
+                <tr><th class="py-3 pr-4 font-medium text-slate-200">Buscar valor</th><td class="py-3 pr-4">O(n)</td><td class="py-3">O(n)</td></tr>
+                <tr><th class="py-3 pr-4 font-medium text-slate-200">Insertar al inicio</th><td class="py-3 pr-4">O(1), enlazar nueva cabeza</td><td class="py-3">O(n), desplazar valores</td></tr>
+                <tr><th class="py-3 pr-4 font-medium text-slate-200">Insertar al final</th><td class="py-3 pr-4">O(1) con referencia a la cola</td><td class="py-3">Amortizado O(1) con <code>push</code></td></tr>
+                <tr><th class="py-3 pr-4 font-medium text-slate-200">Memoria</th><td class="py-3 pr-4">Cada nodo guarda el enlace siguiente</td><td class="py-3">Valores en posiciones indexadas</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="dia-2" aria-labelledby="dia-2-titulo" class="mt-16 scroll-mt-8">
+      <div class="mb-8">
+        <p class="text-sm font-semibold uppercase tracking-widest text-cyan-400">Día 2 · v0.2</p>
+        <h2 id="dia-2-titulo" class="mt-2 text-3xl font-bold text-white">Simulación de recepción</h2>
+        <p class="mt-3 max-w-3xl text-slate-300">Registra turnos normales y urgentes, atiende urgencias primero y prueba deshacer/rehacer. El reloj avanza en minutos simulados para que el reporte de espera sea observable.</p>
+      </div>
+
+      <div class="grid gap-5 lg:grid-cols-2">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+            <h3 class="text-lg font-bold text-white">Admisión y atención</h3>
+            <span class="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-sm font-medium text-cyan-200">Reloj: <span id="reloj-simulacion">0</span> min</span>
+          </div>
+          <form id="form-turno" class="space-y-3">
+            <label for="nombre-paciente" class="block text-sm text-slate-300">Nombre del paciente</label>
+            <div class="flex flex-col gap-3 sm:flex-row">
+              <input id="nombre-paciente" class="min-w-0 flex-1 rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-white placeholder:text-slate-500 focus:border-cyan-400 focus:outline-none focus:ring-1 focus:ring-cyan-400" type="text" placeholder="Ej. Toby" autocomplete="off">
+              <button class="rounded-lg bg-cyan-300 px-4 py-2 font-semibold text-slate-950 hover:bg-cyan-200" type="submit">Registrar turno</button>
+            </div>
+            <label class="inline-flex items-center gap-2 text-sm text-slate-300">
+              <input id="turno-urgente" class="h-4 w-4 accent-rose-400" type="checkbox">
+              Marcar como urgente
+            </label>
+          </form>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <button id="atender-turno" class="rounded-lg border border-cyan-300/50 px-3 py-2 text-sm font-semibold text-cyan-200 hover:bg-cyan-300/10" type="button">Atender siguiente</button>
+            <button id="avanzar-reloj" class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-medium text-slate-300 hover:border-cyan-300" type="button">Avanzar 5 minutos</button>
+            <button id="deshacer-turno" class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-medium text-slate-300 hover:border-amber-300 disabled:cursor-not-allowed disabled:opacity-40" type="button">Deshacer</button>
+            <button id="rehacer-turno" class="rounded-lg border border-slate-700 px-3 py-2 text-sm font-medium text-slate-300 hover:border-amber-300 disabled:cursor-not-allowed disabled:opacity-40" type="button">Rehacer</button>
+          </div>
+          <p id="estado-recepcion" class="mt-4 min-h-6 text-sm text-slate-300" role="status" aria-live="polite"></p>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <h3 class="text-lg font-bold text-white">Colas de espera</h3>
+          <div class="mt-4 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-xl border border-slate-800 bg-slate-950 p-4">
+              <h4 class="text-sm font-semibold text-rose-300">Urgentes · <span id="cantidad-urgentes">0</span></h4>
+              <ol id="lista-urgentes" class="mt-3 space-y-2 text-sm text-slate-300"></ol>
+            </div>
+            <div class="rounded-xl border border-slate-800 bg-slate-950 p-4">
+              <h4 class="text-sm font-semibold text-cyan-200">Normales · <span id="cantidad-normales">0</span></h4>
+              <ol id="lista-normales" class="mt-3 space-y-2 text-sm text-slate-300"></ol>
+            </div>
+          </div>
+          <div class="mt-5 border-t border-slate-800 pt-4">
+            <h4 class="text-sm font-semibold text-white">Reporte de tiempos de espera</h4>
+            <div id="reporte-espera" class="mt-2 text-sm leading-6 text-slate-400" aria-live="polite"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="dia-3" aria-labelledby="dia-3-titulo" class="mt-16 scroll-mt-8">
+      <div class="mb-8">
+        <p class="text-sm font-semibold uppercase tracking-widest text-violet-400">Día 3 · v1.0</p>
+        <h2 id="dia-3-titulo" class="mt-2 text-3xl font-bold text-white">Catálogo y operaciones recursivas</h2>
+        <p class="mt-3 max-w-3xl text-slate-300">Explora un catálogo de servicios anidado y ejecuta operaciones recursivas sobre la lista del Día 1. La traza muestra el avance y el retorno de cada llamada.</p>
+      </div>
+
+      <div class="grid gap-5 lg:grid-cols-2">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <h3 class="text-lg font-bold text-white">Catálogo de servicios</h3>
+          <div id="catalogo-servicios" class="mt-4"></div>
+        </article>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6">
+          <h3 class="text-lg font-bold text-white">Pila de llamadas: lista enlazada</h3>
+          <p class="mt-2 text-sm text-slate-400">La lista inicial contiene Luna, Milo y Nina. Las modificaciones del Día 1 se reflejan aquí.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <button class="rounded-lg border border-violet-400/50 px-3 py-2 text-sm font-semibold text-violet-200 hover:bg-violet-400/10" type="button" data-recursion="contar">Contar nodos</button>
+            <button class="rounded-lg border border-violet-400/50 px-3 py-2 text-sm font-semibold text-violet-200 hover:bg-violet-400/10" type="button" data-recursion="arreglo">Convertir a arreglo</button>
+          </div>
+          <form id="form-buscar-recursivo" class="mt-3 flex flex-col gap-2 sm:flex-row">
+            <input id="valor-recursivo" class="min-w-0 flex-1 rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-white placeholder:text-slate-500 focus:border-violet-400 focus:outline-none focus:ring-1 focus:ring-violet-400" type="text" placeholder="Valor que deseas buscar" autocomplete="off">
+            <button class="rounded-lg border border-violet-400/50 px-3 py-2 text-sm font-semibold text-violet-200 hover:bg-violet-400/10" type="submit">Buscar recursivamente</button>
+          </form>
+          <pre id="traza-recursiva" class="mt-4 max-h-80 min-h-28 overflow-auto rounded-xl border border-slate-800 bg-slate-950 p-4 text-xs leading-5 text-violet-200" aria-live="polite">Elige una operación para ver la traza de llamadas y retornos.</pre>
         </article>
       </div>
     </section>
@@ -93,6 +242,657 @@ node v1.0\catalogo-recursivo.js</code></pre>
   </footer>
 
   <script>
+    class Nodo {
+      constructor(valor) {
+        this.valor = valor;
+        this.siguiente = null;
+      }
+    }
+
+    class ListaEnlazada {
+      constructor() {
+        this.cabeza = null;
+        this.cola = null;
+        this.cantidad = 0;
+      }
+
+      estaVacia() {
+        return this.cabeza === null;
+      }
+
+      agregarAlInicio(valor) {
+        const nuevoNodo = new Nodo(valor);
+        nuevoNodo.siguiente = this.cabeza;
+        this.cabeza = nuevoNodo;
+
+        if (this.cola === null) {
+          this.cola = nuevoNodo;
+        }
+
+        this.cantidad++;
+      }
+
+      agregarAlFinal(valor) {
+        const nuevoNodo = new Nodo(valor);
+
+        if (this.cola === null) {
+          this.cabeza = nuevoNodo;
+          this.cola = nuevoNodo;
+        } else {
+          this.cola.siguiente = nuevoNodo;
+          this.cola = nuevoNodo;
+        }
+
+        this.cantidad++;
+      }
+
+      buscar(valor) {
+        let nodoActual = this.cabeza;
+
+        while (nodoActual !== null) {
+          if (nodoActual.valor === valor) {
+            return nodoActual;
+          }
+
+          nodoActual = nodoActual.siguiente;
+        }
+
+        return null;
+      }
+
+      eliminar(valor) {
+        let nodoActual = this.cabeza;
+        let nodoAnterior = null;
+
+        while (nodoActual !== null) {
+          if (nodoActual.valor === valor) {
+            if (nodoAnterior === null) {
+              this.cabeza = nodoActual.siguiente;
+            } else {
+              nodoAnterior.siguiente = nodoActual.siguiente;
+            }
+
+            if (nodoActual === this.cola) {
+              this.cola = nodoAnterior;
+            }
+
+            this.cantidad--;
+
+            if (this.cabeza === null) {
+              this.cola = null;
+            }
+
+            return true;
+          }
+
+          nodoAnterior = nodoActual;
+          nodoActual = nodoActual.siguiente;
+        }
+
+        return false;
+      }
+
+      toArray() {
+        const valores = [];
+        let nodoActual = this.cabeza;
+
+        while (nodoActual !== null) {
+          valores.push(nodoActual.valor);
+          nodoActual = nodoActual.siguiente;
+        }
+
+        return valores;
+      }
+    }
+
+    const lista = new ListaEnlazada();
+    lista.agregarAlFinal('Luna');
+    lista.agregarAlFinal('Milo');
+    lista.agregarAlFinal('Nina');
+
+    const entradaLista = document.getElementById('lista-valor');
+    const estadoLista = document.getElementById('estado-lista');
+    const vistaLista = document.getElementById('vista-lista');
+    const tamanoLista = document.getElementById('tamano-lista');
+
+    function dibujarLista() {
+      vistaLista.textContent = '';
+
+      if (lista.estaVacia()) {
+        vistaLista.textContent = 'Lista vacía';
+      } else {
+        const valores = lista.toArray();
+
+        for (let i = 0; i < valores.length; i++) {
+          const nodo = document.createElement('span');
+          nodo.className = 'rounded-lg border border-emerald-400/30 bg-emerald-400/10 px-3 py-1.5 font-medium text-emerald-200';
+          nodo.textContent = valores[i];
+          vistaLista.appendChild(nodo);
+
+          const flecha = document.createElement('span');
+          flecha.className = 'text-slate-500';
+          flecha.setAttribute('aria-hidden', 'true');
+          flecha.textContent = i === valores.length - 1 ? '→ null' : '→';
+          vistaLista.appendChild(flecha);
+        }
+      }
+
+      tamanoLista.textContent = 'Tamaño: ' + lista.cantidad + ' · cabeza y cola actualizadas';
+    }
+
+    function ejecutarAccionLista(accion) {
+      const valor = entradaLista.value.trim();
+
+      if (valor === '') {
+        estadoLista.textContent = 'Escribe un valor para realizar la operación.';
+        entradaLista.focus();
+        return;
+      }
+
+      if (accion === 'inicio') {
+        lista.agregarAlInicio(valor);
+        estadoLista.textContent = 'Se agregó "' + valor + '" al inicio.';
+        dibujarLista();
+      } else if (accion === 'final') {
+        lista.agregarAlFinal(valor);
+        estadoLista.textContent = 'Se agregó "' + valor + '" al final.';
+        dibujarLista();
+      } else if (accion === 'buscar') {
+        const encontrado = lista.buscar(valor);
+        estadoLista.textContent = encontrado === null
+          ? '"' + valor + '" no está en la lista.'
+          : '"' + valor + '" está en la lista.';
+      } else if (accion === 'eliminar') {
+        const eliminado = lista.eliminar(valor);
+        estadoLista.textContent = eliminado
+          ? 'Se eliminó la primera coincidencia de "' + valor + '".'
+          : '"' + valor + '" no está en la lista.';
+        dibujarLista();
+      }
+    }
+
+    document.getElementById('form-lista').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+      const accion = evento.submitter ? evento.submitter.dataset.listaAccion : 'final';
+      ejecutarAccionLista(accion);
+    });
+
+    document.getElementById('form-lista').addEventListener('click', function (evento) {
+      const boton = evento.target.closest('button[data-lista-accion]');
+
+      if (boton && boton.type !== 'submit') {
+        ejecutarAccionLista(boton.dataset.listaAccion);
+      }
+    });
+
+    function probarCasosBorde() {
+      let totalPruebas = 0;
+
+      function comprobar(condicion, descripcion) {
+        totalPruebas++;
+
+        if (!condicion) {
+          throw new Error('Falló la prueba: ' + descripcion);
+        }
+      }
+
+      function comprobarValores(listaPrueba, esperados, descripcion) {
+        comprobar(
+          JSON.stringify(listaPrueba.toArray()) === JSON.stringify(esperados),
+          descripcion
+        );
+      }
+
+      const listaPrueba = new ListaEnlazada();
+      comprobar(listaPrueba.estaVacia(), 'reconocer que la lista inicia vacía');
+      comprobar(listaPrueba.cantidad === 0, 'la lista inicia vacía');
+      comprobar(listaPrueba.buscar('Luna') === null, 'buscar en lista vacía');
+      comprobar(listaPrueba.eliminar('Luna') === false, 'eliminar de lista vacía');
+
+      listaPrueba.agregarAlFinal('Luna');
+      comprobarValores(listaPrueba, ['Luna'], 'insertar al final de lista vacía');
+      comprobar(
+        listaPrueba.cabeza === listaPrueba.cola && listaPrueba.cola.siguiente === null,
+        'cabeza y cola apuntan al único nodo'
+      );
+      listaPrueba.agregarAlInicio('Milo');
+      listaPrueba.agregarAlFinal('Nina');
+      comprobarValores(listaPrueba, ['Milo', 'Luna', 'Nina'], 'insertar en ambos extremos');
+      comprobar(
+        listaPrueba.cabeza.valor === 'Milo' && listaPrueba.cola.valor === 'Nina',
+        'actualizar cabeza y cola en inserciones'
+      );
+      comprobar(listaPrueba.buscar('Luna') !== null, 'buscar valor existente');
+
+      listaPrueba.agregarAlFinal('Luna');
+      comprobar(listaPrueba.eliminar('Luna'), 'eliminar valor repetido');
+      comprobarValores(listaPrueba, ['Milo', 'Nina', 'Luna'], 'eliminar solo la primera coincidencia');
+      comprobar(listaPrueba.eliminar('Milo'), 'eliminar la cabeza');
+      comprobar(listaPrueba.eliminar('Luna'), 'eliminar la cola');
+      comprobarValores(listaPrueba, ['Nina'], 'conservar el nodo restante');
+      comprobar(listaPrueba.eliminar('Nina'), 'eliminar el único nodo');
+      comprobar(listaPrueba.cantidad === 0, 'actualizar tamaño al quedar vacía');
+      comprobar(
+        listaPrueba.estaVacia() && listaPrueba.cabeza === null && listaPrueba.cola === null,
+        'limpiar cabeza y cola al quedar vacía'
+      );
+      listaPrueba.agregarAlFinal('Sol');
+      comprobarValores(listaPrueba, ['Sol'], 'reutilizar después de quedar vacía');
+      comprobar(listaPrueba.eliminar('No existe') === false, 'informar valor inexistente');
+      comprobar(listaPrueba.cantidad === 1, 'no cambiar tamaño al no encontrar valor');
+
+      return totalPruebas;
+    }
+
+    document.getElementById('probar-casos').addEventListener('click', function () {
+      const resultado = document.getElementById('estado-pruebas-lista');
+
+      try {
+        const cantidad = probarCasosBorde();
+        resultado.textContent = 'Correcto: pasaron ' + cantidad + ' comprobaciones de casos borde.';
+      } catch (error) {
+        resultado.textContent = error.message;
+      }
+    });
+
+    class Recepcion {
+      constructor() {
+        this.normales = [];
+        this.urgentes = [];
+        this.atendidos = [];
+        this.historial = [];
+        this.porRehacer = [];
+        this.siguienteNumero = 1;
+        this.minutoActual = 0;
+      }
+
+      guardarCambio() {
+        this.historial.push({
+          normales: this.normales.slice(),
+          urgentes: this.urgentes.slice(),
+          atendidos: this.atendidos.slice(),
+          siguienteNumero: this.siguienteNumero,
+          minutoActual: this.minutoActual
+        });
+        this.porRehacer = [];
+      }
+
+      restaurar(estado) {
+        this.normales = estado.normales;
+        this.urgentes = estado.urgentes;
+        this.atendidos = estado.atendidos;
+        this.siguienteNumero = estado.siguienteNumero;
+        this.minutoActual = estado.minutoActual;
+      }
+
+      registrar(nombre, urgente) {
+        this.guardarCambio();
+        const turno = {
+          numero: this.siguienteNumero,
+          nombre: nombre,
+          urgente: urgente,
+          llegada: this.minutoActual
+        };
+        this.siguienteNumero++;
+
+        if (urgente) {
+          this.urgentes.push(turno);
+        } else {
+          this.normales.push(turno);
+        }
+
+        return turno;
+      }
+
+      atenderSiguiente() {
+        if (this.urgentes.length === 0 && this.normales.length === 0) {
+          return null;
+        }
+
+        this.guardarCambio();
+        let turno;
+
+        if (this.urgentes.length > 0) {
+          turno = this.urgentes.shift();
+        } else {
+          turno = this.normales.shift();
+        }
+
+        const atendido = {
+          numero: turno.numero,
+          nombre: turno.nombre,
+          espera: this.minutoActual - turno.llegada
+        };
+        this.atendidos.push(atendido);
+        this.minutoActual += 5;
+        return atendido;
+      }
+
+      avanzarTiempo() {
+        this.guardarCambio();
+        this.minutoActual += 5;
+      }
+
+      deshacer() {
+        if (this.historial.length === 0) {
+          return false;
+        }
+
+        this.porRehacer.push({
+          normales: this.normales.slice(),
+          urgentes: this.urgentes.slice(),
+          atendidos: this.atendidos.slice(),
+          siguienteNumero: this.siguienteNumero,
+          minutoActual: this.minutoActual
+        });
+        this.restaurar(this.historial.pop());
+        return true;
+      }
+
+      rehacer() {
+        if (this.porRehacer.length === 0) {
+          return false;
+        }
+
+        this.historial.push({
+          normales: this.normales.slice(),
+          urgentes: this.urgentes.slice(),
+          atendidos: this.atendidos.slice(),
+          siguienteNumero: this.siguienteNumero,
+          minutoActual: this.minutoActual
+        });
+        this.restaurar(this.porRehacer.pop());
+        return true;
+      }
+    }
+
+    const recepcion = new Recepcion();
+    const estadoRecepcion = document.getElementById('estado-recepcion');
+    const relojSimulacion = document.getElementById('reloj-simulacion');
+    const listaUrgentes = document.getElementById('lista-urgentes');
+    const listaNormales = document.getElementById('lista-normales');
+    const botonDeshacer = document.getElementById('deshacer-turno');
+    const botonRehacer = document.getElementById('rehacer-turno');
+
+    function dibujarCola(turnos, elemento, textoVacio) {
+      elemento.textContent = '';
+
+      if (turnos.length === 0) {
+        const vacio = document.createElement('li');
+        vacio.className = 'text-slate-500';
+        vacio.textContent = textoVacio;
+        elemento.appendChild(vacio);
+        return;
+      }
+
+      for (let i = 0; i < turnos.length; i++) {
+        const item = document.createElement('li');
+        item.className = 'rounded-md bg-slate-900 px-2 py-1';
+        item.textContent = '#' + turnos[i].numero + ' · ' + turnos[i].nombre
+          + ' · llegó en min ' + turnos[i].llegada;
+        elemento.appendChild(item);
+      }
+    }
+
+    function dibujarRecepcion() {
+      relojSimulacion.textContent = recepcion.minutoActual;
+      document.getElementById('cantidad-urgentes').textContent = recepcion.urgentes.length;
+      document.getElementById('cantidad-normales').textContent = recepcion.normales.length;
+      dibujarCola(recepcion.urgentes, listaUrgentes, 'No hay urgencias pendientes.');
+      dibujarCola(recepcion.normales, listaNormales, 'No hay turnos normales pendientes.');
+      botonDeshacer.disabled = recepcion.historial.length === 0;
+      botonRehacer.disabled = recepcion.porRehacer.length === 0;
+
+      const reporte = document.getElementById('reporte-espera');
+      reporte.textContent = '';
+
+      if (recepcion.atendidos.length === 0) {
+        reporte.textContent = 'Aún no hay pacientes atendidos.';
+        return;
+      }
+
+      let suma = 0;
+      let minima = recepcion.atendidos[0].espera;
+      let maxima = recepcion.atendidos[0].espera;
+
+      for (let i = 0; i < recepcion.atendidos.length; i++) {
+        const atendido = recepcion.atendidos[i];
+        suma += atendido.espera;
+        if (atendido.espera < minima) {
+          minima = atendido.espera;
+        }
+        if (atendido.espera > maxima) {
+          maxima = atendido.espera;
+        }
+      }
+
+      const promedio = suma / recepcion.atendidos.length;
+      const resumen = document.createElement('p');
+      resumen.className = 'text-slate-300';
+      resumen.textContent = 'Atendidos: ' + recepcion.atendidos.length
+        + ' · promedio: ' + promedio.toFixed(1) + ' min'
+        + ' · mínimo: ' + minima + ' min · máximo: ' + maxima + ' min';
+      reporte.appendChild(resumen);
+
+      const detalle = document.createElement('ul');
+      detalle.className = 'mt-2 space-y-1';
+
+      for (let i = 0; i < recepcion.atendidos.length; i++) {
+        const item = document.createElement('li');
+        item.textContent = '#' + recepcion.atendidos[i].numero + ' '
+          + recepcion.atendidos[i].nombre + ': '
+          + recepcion.atendidos[i].espera + ' min de espera';
+        detalle.appendChild(item);
+      }
+
+      reporte.appendChild(detalle);
+    }
+
+    document.getElementById('form-turno').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+      const entrada = document.getElementById('nombre-paciente');
+      const nombre = entrada.value.trim();
+
+      if (nombre === '') {
+        estadoRecepcion.textContent = 'Escribe el nombre del paciente para registrar el turno.';
+        entrada.focus();
+        return;
+      }
+
+      const urgente = document.getElementById('turno-urgente').checked;
+      const turno = recepcion.registrar(nombre, urgente);
+      document.getElementById('turno-urgente').checked = false;
+      entrada.value = '';
+      estadoRecepcion.textContent = 'Turno #' + turno.numero + ' registrado'
+        + (urgente ? ' como urgente.' : ' en la cola normal.');
+      dibujarRecepcion();
+      entrada.focus();
+    });
+
+    document.getElementById('atender-turno').addEventListener('click', function () {
+      const atendido = recepcion.atenderSiguiente();
+
+      if (atendido === null) {
+        estadoRecepcion.textContent = 'No hay turnos pendientes para atender.';
+      } else {
+        estadoRecepcion.textContent = 'Atendido #' + atendido.numero + ' '
+          + atendido.nombre + '; esperó ' + atendido.espera
+          + ' min. La atención avanzó el reloj 5 min.';
+      }
+
+      dibujarRecepcion();
+    });
+
+    document.getElementById('avanzar-reloj').addEventListener('click', function () {
+      recepcion.avanzarTiempo();
+      estadoRecepcion.textContent = 'El reloj avanzó 5 minutos.';
+      dibujarRecepcion();
+    });
+
+    botonDeshacer.addEventListener('click', function () {
+      if (recepcion.deshacer()) {
+        estadoRecepcion.textContent = 'Se deshizo la última acción.';
+      }
+      dibujarRecepcion();
+    });
+
+    botonRehacer.addEventListener('click', function () {
+      if (recepcion.rehacer()) {
+        estadoRecepcion.textContent = 'Se rehizo la última acción.';
+      }
+      dibujarRecepcion();
+    });
+
+    const catalogo = [
+      {
+        nombre: 'Atención veterinaria',
+        servicios: [],
+        categorias: [
+          {
+            nombre: 'Consultas',
+            servicios: ['Consulta general', 'Vacunación', 'Control de salud'],
+            categorias: []
+          },
+          {
+            nombre: 'Procedimientos',
+            servicios: ['Limpieza dental', 'Curación de heridas'],
+            categorias: []
+          }
+        ]
+      },
+      {
+        nombre: 'Cuidado y bienestar',
+        servicios: ['Baño', 'Corte de uñas'],
+        categorias: []
+      }
+    ];
+
+    function dibujarCategorias(categorias, contenedor, nivel) {
+      const listaCategorias = document.createElement('ul');
+      listaCategorias.className = nivel === 0
+        ? 'space-y-3'
+        : 'mt-2 space-y-2 border-l border-slate-700 pl-4';
+
+      for (let i = 0; i < categorias.length; i++) {
+        const categoria = categorias[i];
+        const item = document.createElement('li');
+        const nombre = document.createElement('h4');
+        nombre.className = 'font-semibold text-violet-200';
+        nombre.textContent = categoria.nombre;
+        item.appendChild(nombre);
+
+        if (categoria.servicios.length > 0) {
+          const servicios = document.createElement('ul');
+          servicios.className = 'mt-2 flex flex-wrap gap-2';
+
+          for (let j = 0; j < categoria.servicios.length; j++) {
+            const servicio = document.createElement('li');
+            servicio.className = 'rounded-full border border-slate-700 bg-slate-950 px-3 py-1 text-xs text-slate-300';
+            servicio.textContent = categoria.servicios[j];
+            servicios.appendChild(servicio);
+          }
+
+          item.appendChild(servicios);
+        }
+
+        if (categoria.categorias.length > 0) {
+          dibujarCategorias(categoria.categorias, item, nivel + 1);
+        }
+
+        listaCategorias.appendChild(item);
+      }
+
+      contenedor.appendChild(listaCategorias);
+    }
+
+    dibujarCategorias(catalogo, document.getElementById('catalogo-servicios'), 0);
+
+    const trazaRecursiva = document.getElementById('traza-recursiva');
+
+    function sangria(nivel) {
+      return '  '.repeat(nivel);
+    }
+
+    function contarRecursivamente(nodo, nivel, traza) {
+      traza.push(sangria(nivel) + 'contar(' + (nodo === null ? 'null' : nodo.valor) + ')');
+
+      if (nodo === null) {
+        traza.push(sangria(nivel) + 'retorna 0');
+        return 0;
+      }
+
+      const resultado = 1 + contarRecursivamente(nodo.siguiente, nivel + 1, traza);
+      traza.push(sangria(nivel) + 'retorna ' + resultado);
+      return resultado;
+    }
+
+    function buscarRecursivamente(nodo, valor, nivel, traza) {
+      traza.push(sangria(nivel) + 'buscar(' + valor + ', '
+        + (nodo === null ? 'null' : nodo.valor) + ')');
+
+      if (nodo === null) {
+        traza.push(sangria(nivel) + 'retorna false');
+        return false;
+      }
+
+      if (nodo.valor === valor) {
+        traza.push(sangria(nivel) + 'retorna true');
+        return true;
+      }
+
+      const encontrado = buscarRecursivamente(nodo.siguiente, valor, nivel + 1, traza);
+      traza.push(sangria(nivel) + 'retorna ' + encontrado);
+      return encontrado;
+    }
+
+    function convertirRecursivamente(nodo, valores, nivel, traza) {
+      traza.push(sangria(nivel) + 'convertir(' + (nodo === null ? 'null' : nodo.valor) + ')');
+
+      if (nodo === null) {
+        traza.push(sangria(nivel) + 'retorna [' + valores.join(', ') + ']');
+        return valores;
+      }
+
+      valores.push(nodo.valor);
+      const resultado = convertirRecursivamente(nodo.siguiente, valores, nivel + 1, traza);
+      traza.push(sangria(nivel) + 'retorna [' + resultado.join(', ') + ']');
+      return resultado;
+    }
+
+    document.querySelectorAll('[data-recursion]').forEach(function (boton) {
+      boton.addEventListener('click', function () {
+        const traza = [];
+
+        if (boton.dataset.recursion === 'contar') {
+          const total = contarRecursivamente(lista.cabeza, 0, traza);
+          traza.push('Resultado: ' + total + ' nodos');
+        } else {
+          const valores = convertirRecursivamente(lista.cabeza, [], 0, traza);
+          traza.push('Resultado: [' + valores.join(', ') + ']');
+        }
+
+        trazaRecursiva.textContent = traza.join('\n');
+      });
+    });
+
+    document.getElementById('form-buscar-recursivo').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+      const valor = document.getElementById('valor-recursivo').value.trim();
+
+      if (valor === '') {
+        trazaRecursiva.textContent = 'Escribe un valor para buscar en la lista.';
+        return;
+      }
+
+      const traza = [];
+      const encontrado = buscarRecursivamente(lista.cabeza, valor, 0, traza);
+      traza.push('Resultado: ' + (encontrado ? 'valor encontrado' : 'valor no encontrado'));
+      trazaRecursiva.textContent = traza.join('\n');
+    });
+
+    dibujarLista();
+    dibujarRecepcion();
+
     const botonCopiar = document.getElementById('copiar-comandos');
     const comandos = document.getElementById('comandos').textContent;
     const estadoCopia = document.getElementById('estado-copia');
