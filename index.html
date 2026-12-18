@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portada del proyecto Patitas: estructuras de datos y algoritmia con JavaScript y Node.js.">
+  <title>Patitas · Algoritmia 2 (Semana 2)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+  <header class="relative overflow-hidden border-b border-slate-800">
+    <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/10 via-transparent to-cyan-500/10"></div>
+    <div class="relative mx-auto max-w-6xl px-6 py-16 sm:py-24">
+      <div class="mb-6 flex flex-wrap items-center gap-3">
+        <span class="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-sm font-medium text-emerald-300">Proyecto educativo</span>
+        <span class="rounded-full border border-slate-700 bg-slate-900 px-3 py-1 text-sm font-medium text-slate-300">Node.js 14+</span>
+      </div>
+      <h1 class="max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-6xl">Patitas · Algoritmia 2 (Semana 2)</h1>
+      <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">Un recorrido práctico por listas enlazadas, colas de recepción y recursividad con JavaScript básico, claro y sin librerías externas.</p>
+      <a class="mt-8 inline-flex items-center gap-2 font-semibold text-emerald-300 underline decoration-emerald-500/50 underline-offset-4 hover:text-emerald-200" href="README.md">Leer el README del proyecto <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6 py-14 sm:py-16">
+    <section aria-labelledby="versiones-titulo">
+      <div class="mb-8">
+        <p class="text-sm font-semibold uppercase tracking-widest text-emerald-400">Explora el proyecto</p>
+        <h2 id="versiones-titulo" class="mt-2 text-3xl font-bold text-white">Versiones</h2>
+      </div>
+
+      <div class="grid gap-5 lg:grid-cols-3">
+        <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/70 p-6 shadow-xl shadow-black/10">
+          <div class="mb-4 flex items-center justify-between">
+            <h3 class="text-xl font-bold text-white">v0.1 · Lista enlazada</h3>
+            <span class="rounded-full bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">Fundamentos</span>
+          </div>
+          <p class="text-sm leading-6 text-slate-300">Clases <code class="text-emerald-200">Nodo</code> y <code class="text-emerald-200">ListaEnlazada</code>, operaciones básicas y pruebas de casos borde.</p>
+          <p class="mt-4 text-sm text-slate-400">Incluye una comparación entre listas enlazadas y arreglos.</p>
+          <div class="mt-auto flex flex-wrap gap-x-4 gap-y-2 pt-6 text-sm font-medium">
+            <a class="text-emerald-300 hover:text-emerald-200" href="v0.1/nodo.js">nodo.js</a>
+            <a class="text-emerald-300 hover:text-emerald-200" href="v0.1/lista-enlazada.js">lista-enlazada.js</a>
+            <a class="text-emerald-300 hover:text-emerald-200" href="v0.1/tabla-lista-vs-arreglo.md">tabla comparativa</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/70 p-6 shadow-xl shadow-black/10">
+          <div class="mb-4 flex items-center justify-between">
+            <h3 class="text-xl font-bold text-white">v0.2 · Recepción</h3>
+            <span class="rounded-full bg-cyan-400/10 px-3 py-1 text-xs font-semibold text-cyan-300">Turnos</span>
+          </div>
+          <p class="text-sm leading-6 text-slate-300">Cola de recepción con turnos normales y urgentes, manteniendo el orden de atención.</p>
+          <p class="mt-4 text-sm text-slate-400">Deshacer y rehacer operaciones, con reporte de tiempos de espera.</p>
+          <div class="mt-auto pt-6 text-sm font-medium">
+            <a class="text-emerald-300 hover:text-emerald-200" href="v0.2/recepcion.js">recepcion.js</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col rounded-2xl border border-slate-800 bg-slate-900/70 p-6 shadow-xl shadow-black/10">
+          <div class="mb-4 flex items-center justify-between">
+            <h3 class="text-xl font-bold text-white">v1.0 · Recursividad</h3>
+            <span class="rounded-full bg-violet-400/10 px-3 py-1 text-xs font-semibold text-violet-300">Catálogo</span>
+          </div>
+          <p class="text-sm leading-6 text-slate-300">Catálogo de categorías anidadas y operaciones recursivas sobre una lista enlazada.</p>
+          <p class="mt-4 text-sm text-slate-400">Las demostraciones incluyen trazas de llamadas y retornos de la pila.</p>
+          <div class="mt-auto pt-6 text-sm font-medium">
+            <a class="text-emerald-300 hover:text-emerald-200" href="v1.0/catalogo-recursivo.js">catalogo-recursivo.js</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="comandos-titulo" class="mt-16 rounded-2xl border border-slate-800 bg-slate-900/70 p-6 sm:p-8">
+      <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-widest text-emerald-400">Sin instalación</p>
+          <h2 id="comandos-titulo" class="mt-2 text-2xl font-bold text-white">Ejecutar en terminal</h2>
+          <p class="mt-2 text-sm text-slate-400">Desde la raíz del proyecto, con Node.js instalado.</p>
+        </div>
+        <button id="copiar-comandos" type="button" class="inline-flex shrink-0 items-center justify-center rounded-lg bg-emerald-400 px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-emerald-300 focus:outline-none focus:ring-2 focus:ring-emerald-300 focus:ring-offset-2 focus:ring-offset-slate-900">Copiar comandos</button>
+      </div>
+      <pre class="mt-6 overflow-x-auto rounded-xl border border-slate-800 bg-slate-950 p-5 text-sm leading-7 text-emerald-200"><code id="comandos">node v0.1\lista-enlazada.js
+node v0.2\recepcion.js
+node v1.0\catalogo-recursivo.js</code></pre>
+      <p id="estado-copia" class="mt-3 min-h-5 text-sm text-slate-400" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-6 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+      <span>Patitas · Algoritmia 2 (Semana 2)</span>
+      <a class="hover:text-emerald-300" href="README.md">Documentación del proyecto</a>
+    </div>
+  </footer>
+
+  <script>
+    const botonCopiar = document.getElementById('copiar-comandos');
+    const comandos = document.getElementById('comandos').textContent;
+    const estadoCopia = document.getElementById('estado-copia');
+
+    botonCopiar.addEventListener('click', async function () {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(comandos);
+        } else {
+          const campoTemporal = document.createElement('textarea');
+          campoTemporal.value = comandos;
+          campoTemporal.setAttribute('readonly', '');
+          campoTemporal.style.position = 'fixed';
+          campoTemporal.style.left = '-9999px';
+          document.body.appendChild(campoTemporal);
+          campoTemporal.select();
+          const copiado = document.execCommand('copy');
+          document.body.removeChild(campoTemporal);
+
+          if (!copiado) {
+            throw new Error('El navegador no permitió copiar los comandos.');
+          }
+        }
+
+        estadoCopia.textContent = 'Comandos copiados.';
+      } catch (error) {
+        estadoCopia.textContent = 'No se pudieron copiar los comandos. Selecciónalos y cópialos manualmente.';
+      }
+    });
+  </script>
+</body>
+</html>
